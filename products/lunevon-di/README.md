@@ -4,7 +4,8 @@ Public release records for **Lunevon DI**.
 
 ## Current
 
-- [1.0.9](1.0.9.md) — current release
+- [1.0.10](1.0.10.md) — current verified RuStore release (21 November 2026)
+- [1.0.9](1.0.9.md) — previous release
 
 ## Product
 
