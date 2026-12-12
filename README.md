@@ -25,8 +25,9 @@ It contains release metadata, public changelogs, permission notes and verificati
 
 | Product | Version | Status | Details |
 |---|---:|---|---|
-| **Lunevon DI** | **1.0.9** | Published · RuStore | [Release record](products/lunevon-di/1.0.9.md) |
+| **Характеристики телефона (Lunevon DI)** | **1.0.10** | Published · RuStore | [Release record](products/lunevon-di/1.0.10.md) |
 | **Lunevon Signal** | **1.0.5** | Published · RuStore | [Release record](products/lunevon-signal/1.0.5.md) |
+| **Lunevon Light** | **1.0.1** | Published · RuStore | [Release record](products/lunevon-light/1.0.1.md) |
 
 ---
 
@@ -36,9 +37,9 @@ It contains release metadata, public changelogs, permission notes and verificati
 
 Device information and diagnostics for Android with technical characteristics, current readings and local report export.
 
-- Current release: **1.0.9**
+- Current release: **1.0.10**
 - Languages: **RU / EN**
-- Local PDF / TXT report export
+- Local PDF / TXT / JSON report export and live sensor data
 - Optional quick-access notification
 - No Internet permission
 
@@ -60,6 +61,20 @@ Real-time Wi-Fi signal visualization and local connection information.
 [Product page →](https://lunevon.com/products/signal/)  
 [RuStore →](https://www.rustore.ru/catalog/app/com.lunevon.signal)  
 [Release history →](products/lunevon-signal/README.md)
+
+### Lunevon Light
+
+Offline ambient-light measurement using an available Android sensor, with saved sessions and comparisons.
+
+- Current RuStore release: **1.0.1**
+- Languages: **RU / EN**
+- Live lux values, history and comparison of saved measurements
+- No Internet permission; notification quick access is optional
+- **1.0.2 is in development**, not a confirmed public release
+
+[Product page →](https://lunevon.com/products/light/)  
+[RuStore →](https://www.rustore.ru/catalog/app/com.lunevon.light)  
+[Release history →](products/lunevon-light/README.md)
 
 ---
 
